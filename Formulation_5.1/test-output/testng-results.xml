@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="78" passed="76" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-10T11:29:14 IST" name="Command line suite" finished-at="2025-11-10T11:57:19 IST" duration-ms="1685562">
+    <groups>
+    </groups>
+    <test started-at="2025-11-10T11:29:14 IST" name="Command line test" finished-at="2025-11-10T11:57:19 IST" duration-ms="1685562">
+      <class name="com.chemia.formulation.testcases.MasterdataTestCases">
+        <test-method is-config="true" signature="DriverSetp()[pri:0, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:29:14 IST" name="DriverSetp" finished-at="2025-11-10T11:29:17 IST" duration-ms="3382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DriverSetp -->
+        <test-method signature="TC_chemia_5_1_Validate_error_meassages_While_Creating_dosage_Form()[pri:0, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:29:17 IST" name="TC_chemia_5_1_Validate_error_meassages_While_Creating_dosage_Form" finished-at="2025-11-10T11:29:42 IST" duration-ms="24708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validate_error_meassages_While_Creating_dosage_Form -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type()[pri:1, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:29:42 IST" name="TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type" finished-at="2025-11-10T11:29:50 IST" duration-ms="8483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_of_Liquid_Dosage_Form_Type()[pri:2, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:29:50 IST" name="TC_chemia_5_1_Validateing_Creation_of_Liquid_Dosage_Form_Type" finished-at="2025-11-10T11:29:58 IST" duration-ms="7986" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_of_Liquid_Dosage_Form_Type -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_of_Semi_solid_Dosage_Form_Type()[pri:3, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:29:58 IST" name="TC_chemia_5_1_Validateing_Creation_of_Semi_solid_Dosage_Form_Type" finished-at="2025-11-10T11:30:06 IST" duration-ms="7993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_of_Semi_solid_Dosage_Form_Type -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_of_Miscellaneous_Dosage_Form_Type()[pri:4, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:30:06 IST" name="TC_chemia_5_1_Validateing_Creation_of_Miscellaneous_Dosage_Form_Type" finished-at="2025-11-10T11:30:14 IST" duration-ms="7738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_of_Miscellaneous_Dosage_Form_Type -->
+        <test-method signature="TC_chemia_5_1_Validateing_Multiple_DosageFormName_WithSameName()[pri:5, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:30:14 IST" name="TC_chemia_5_1_Validateing_Multiple_DosageFormName_WithSameName" finished-at="2025-11-10T11:30:22 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type" duration-ms="7922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Multiple_DosageFormName_WithSameName -->
+        <test-method signature="TC_chemia_5_1_Validateing_Disabling_And_enabling_of_FormType()[pri:6, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:30:22 IST" name="TC_chemia_5_1_Validateing_Disabling_And_enabling_of_FormType" finished-at="2025-11-10T11:30:33 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type" duration-ms="10783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Disabling_And_enabling_of_FormType -->
+        <test-method signature="TC_chemia_5_1_Validateing_Error_message_While_creating_textObservationParameters()[pri:7, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:30:33 IST" name="TC_chemia_5_1_Validateing_Error_message_While_creating_textObservationParameters" finished-at="2025-11-10T11:30:57 IST" duration-ms="24252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Error_message_While_creating_textObservationParameters -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_Of_TextObservationParameter()[pri:8, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:30:57 IST" name="TC_chemia_5_1_Validateing_Creation_Of_TextObservationParameter" finished-at="2025-11-10T11:31:18 IST" duration-ms="21005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_Of_TextObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_Error_message_While_creating_IntegerOrDecimalObservationParameters()[pri:9, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:31:18 IST" name="TC_chemia_5_1_Validateing_Error_message_While_creating_IntegerOrDecimalObservationParameters" finished-at="2025-11-10T11:31:58 IST" duration-ms="40051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Error_message_While_creating_IntegerOrDecimalObservationParameters -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_Of_IntegerObservationParameter()[pri:10, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:31:58 IST" name="TC_chemia_5_1_Validateing_Creation_Of_IntegerObservationParameter" finished-at="2025-11-10T11:32:21 IST" duration-ms="22390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_Of_IntegerObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_Of_DecimalObservationParameter()[pri:11, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:32:21 IST" name="TC_chemia_5_1_Validateing_Creation_Of_DecimalObservationParameter" finished-at="2025-11-10T11:32:43 IST" duration-ms="22105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_Of_DecimalObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creation_Of_DateObservationParameter()[pri:12, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:32:43 IST" name="TC_chemia_5_1_Validateing_Creation_Of_DateObservationParameter" finished-at="2025-11-10T11:32:53 IST" duration-ms="10365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creation_Of_DateObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_EnablingAndDisabling_ObservationParameter()[pri:13, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:32:53 IST" name="TC_chemia_5_1_Validateing_EnablingAndDisabling_ObservationParameter" finished-at="2025-11-10T11:33:05 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_Of_DateObservationParameter" duration-ms="11764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_EnablingAndDisabling_ObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_Error_Message_while_Adding_ExceltoTheApplication()[pri:14, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:33:05 IST" name="TC_chemia_5_1_Validateing_Error_Message_while_Adding_ExceltoTheApplication" finished-at="2025-11-10T11:33:36 IST" duration-ms="31474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Error_Message_while_Adding_ExceltoTheApplication -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile()[pri:15, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:33:36 IST" name="TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile" finished-at="2025-11-10T11:33:42 IST" duration-ms="6162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile -->
+        <test-method signature="TC_chemia_5_1_Validateing_Creating_multiple_Templates_WithSameName()[pri:16, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:33:42 IST" name="TC_chemia_5_1_Validateing_Creating_multiple_Templates_WithSameName" finished-at="2025-11-10T11:33:49 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile" duration-ms="6240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Creating_multiple_Templates_WithSameName -->
+        <test-method signature="TC_chemia_5_1_Validateing_EnableAndDisable_Template()[pri:17, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:33:49 IST" name="TC_chemia_5_1_Validateing_EnableAndDisable_Template" finished-at="2025-11-10T11:34:00 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile" duration-ms="11186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_EnableAndDisable_Template -->
+        <test-method signature="TC_chemia_5_1_Validateing_Error_Message_while_Adding_InnovatorCharaters()[pri:18, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:34:00 IST" name="TC_chemia_5_1_Validateing_Error_Message_while_Adding_InnovatorCharaters" finished-at="2025-11-10T11:34:24 IST" duration-ms="23846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Error_Message_while_Adding_InnovatorCharaters -->
+        <test-method signature="TC_chemia_5_1_Validateing__Adding_All_observationParametrs_To_InnovatorCharater()[pri:19, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:34:24 IST" name="TC_chemia_5_1_Validateing__Adding_All_observationParametrs_To_InnovatorCharater" finished-at="2025-11-10T11:34:39 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_Of_DecimalObservationParameter, com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_Of_TextObservationParameter, com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type, com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_Of_DateObservationParameter, com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_Of_IntegerObservationParameter" duration-ms="15131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing__Adding_All_observationParametrs_To_InnovatorCharater -->
+        <test-method signature="TC_chemia_5_1_Validateing_MandataingAndUnmandating_ObservationParameter()[pri:20, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:34:39 IST" name="TC_chemia_5_1_Validateing_MandataingAndUnmandating_ObservationParameter" finished-at="2025-11-10T11:34:52 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing__Adding_All_observationParametrs_To_InnovatorCharater" duration-ms="13140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_MandataingAndUnmandating_ObservationParameter -->
+        <test-method signature="TC_chemia_5_1_Validateing_Inserting_ObservationParemter_to_innovatorcharater()[pri:21, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:34:52 IST" name="TC_chemia_5_1_Validateing_Inserting_ObservationParemter_to_innovatorcharater" finished-at="2025-11-10T11:35:02 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing__Adding_All_observationParametrs_To_InnovatorCharater" duration-ms="9963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Inserting_ObservationParemter_to_innovatorcharater -->
+        <test-method signature="TC_chemia_5_1_Validateing_Removeing_ObservationParemter_From_innovatorcharater()[pri:22, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:35:02 IST" name="TC_chemia_5_1_Validateing_Removeing_ObservationParemter_From_innovatorcharater" finished-at="2025-11-10T11:35:10 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Inserting_ObservationParemter_to_innovatorcharater" duration-ms="8005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validateing_Removeing_ObservationParemter_From_innovatorcharater -->
+        <test-method signature="TC_chemia_5_1_Validate_error_meassages_On_manfacturing_Steps()[pri:23, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:35:10 IST" name="TC_chemia_5_1_Validate_error_meassages_On_manfacturing_Steps" finished-at="2025-11-10T11:35:34 IST" duration-ms="23988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_chemia_5_1_Validate_error_meassages_On_manfacturing_Steps -->
+        <test-method signature="TC_Chemia_5_1_Validating_Creating_ManfacturingStep()[pri:24, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:35:34 IST" name="TC_Chemia_5_1_Validating_Creating_ManfacturingStep" finished-at="2025-11-10T11:36:09 IST" duration-ms="35508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_Creating_ManfacturingStep -->
+        <test-method signature="TC_Chemia_5_1_Validating_AddingAndEditing_ProceduretotheStep()[pri:25, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:36:09 IST" name="TC_Chemia_5_1_Validating_AddingAndEditing_ProceduretotheStep" finished-at="2025-11-10T11:36:34 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validating_Creating_ManfacturingStep" duration-ms="24203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_AddingAndEditing_ProceduretotheStep -->
+        <test-method signature="TC_Chemia_5_1_Validating_AddingAndEditing_ObservationtotheStep()[pri:26, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:36:34 IST" name="TC_Chemia_5_1_Validating_AddingAndEditing_ObservationtotheStep" finished-at="2025-11-10T11:36:58 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validating_Creating_ManfacturingStep" duration-ms="24002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_AddingAndEditing_ObservationtotheStep -->
+        <test-method signature="TC_Chemia_5_1_Validating_StepExcelFunctionalitys()[pri:27, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:36:58 IST" name="TC_Chemia_5_1_Validating_StepExcelFunctionalitys" finished-at="2025-11-10T11:37:22 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creating_embadded_ExcelFile, com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validating_Creating_ManfacturingStep" duration-ms="24447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_StepExcelFunctionalitys -->
+        <test-method signature="TC_Chemia_5_1_Validating_DisableAndEnableStep()[pri:28, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:37:22 IST" name="TC_Chemia_5_1_Validating_DisableAndEnableStep" finished-at="2025-11-10T11:37:34 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validating_Creating_ManfacturingStep" duration-ms="12310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_DisableAndEnableStep -->
+        <test-method signature="TC_Chemia_5_1_Validate_error_meassages_On_manfacturingmethods()[pri:29, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:37:34 IST" name="TC_Chemia_5_1_Validate_error_meassages_On_manfacturingmethods" finished-at="2025-11-10T11:37:57 IST" duration-ms="22508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_error_meassages_On_manfacturingmethods -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_Manfacturing_Method()[pri:30, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:37:57 IST" name="TC_Chemia_5_1_Validate_Creating_Manfacturing_Method" finished-at="2025-11-10T11:38:26 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_chemia_5_1_Validateing_Creation_of_solid_Dosage_Form_Type" duration-ms="28994" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_Manfacturing_Method -->
+        <test-method signature="TC_Chemia_5_1_Validate_Adding_Steps_To_ManfactiringMethod()[pri:31, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:38:26 IST" name="TC_Chemia_5_1_Validate_Adding_Steps_To_ManfactiringMethod" finished-at="2025-11-10T11:38:38 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validate_Creating_Manfacturing_Method" duration-ms="12448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Adding_Steps_To_ManfactiringMethod -->
+        <test-method signature="TC_Chemia_5_1_Validate_Insearting_step_to_Manfacturing_method()[pri:32, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:38:38 IST" name="TC_Chemia_5_1_Validate_Insearting_step_to_Manfacturing_method" finished-at="2025-11-10T11:38:49 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validate_Adding_Steps_To_ManfactiringMethod" duration-ms="10782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Insearting_step_to_Manfacturing_method -->
+        <test-method signature="TC_Chemia_5_1_Validate_Removeing_step_From_Manfacturing_method()[pri:33, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:38:49 IST" name="TC_Chemia_5_1_Validate_Removeing_step_From_Manfacturing_method" finished-at="2025-11-10T11:39:08 IST" duration-ms="19169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Removeing_step_From_Manfacturing_method -->
+        <test-method signature="TC_Chemic_5_1_Validate_disable_And_Enable_Manfacturing_Method()[pri:34, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:39:08 IST" name="TC_Chemic_5_1_Validate_disable_And_Enable_Manfacturing_Method" finished-at="2025-11-10T11:39:22 IST" depends-on-methods="com.chemia.formulation.testcases.MasterdataTestCases.TC_Chemia_5_1_Validate_Creating_Manfacturing_Method" duration-ms="13706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemic_5_1_Validate_disable_And_Enable_Manfacturing_Method -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.chemia.formulation.testcases.MasterdataTestCases@589b028e]" started-at="2025-11-10T11:39:22 IST" name="tearDown" finished-at="2025-11-10T11:39:22 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.chemia.formulation.testcases.MasterdataTestCases -->
+      <class name="com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases">
+        <test-method is-config="true" signature="DriverSetp()[pri:0, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:39:22 IST" name="DriverSetp" finished-at="2025-11-10T11:39:24 IST" duration-ms="1757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DriverSetp -->
+        <test-method signature="Settings()[pri:-1, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:39:24 IST" name="Settings" finished-at="2025-11-10T11:39:35 IST" duration-ms="10808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Settings -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_messages_While_Creating_New_project()[pri:0, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:39:35 IST" name="TC_Chemia_5_1_Validate_Error_messages_While_Creating_New_project" finished-at="2025-11-10T11:39:43 IST" duration-ms="8536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_messages_While_Creating_New_project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_New_Project_And_Creating_multiple_projects_with_SameName()[pri:1, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:39:43 IST" name="TC_Chemia_5_1_Validate_Creating_New_Project_And_Creating_multiple_projects_with_SameName" finished-at="2025-11-10T11:40:02 IST" duration-ms="18579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_New_Project_And_Creating_multiple_projects_with_SameName -->
+        <test-method signature="TC_Chemia_5_1_Validate_Closing_And_Reopening_project()[pri:2, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:40:02 IST" name="TC_Chemia_5_1_Validate_Closing_And_Reopening_project" finished-at="2025-11-10T11:40:16 IST" duration-ms="13583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Closing_And_Reopening_project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Editing_project()[pri:3, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:40:16 IST" name="TC_Chemia_5_1_Validate_Editing_project" finished-at="2025-11-10T11:40:31 IST" depends-on-methods="com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases.TC_Chemia_5_1_Validate_Creating_New_Project_And_Creating_multiple_projects_with_SameName" duration-ms="15008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Editing_project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Deactivation_project()[pri:4, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:40:31 IST" name="TC_Chemia_5_1_Validate_Deactivation_project" finished-at="2025-11-10T11:40:56 IST" depends-on-methods="com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases.TC_Chemia_5_1_Validate_Creating_New_Project_And_Creating_multiple_projects_with_SameName" duration-ms="25366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Deactivation_project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_message_while_Creating_Attributes()[pri:5, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:40:56 IST" name="TC_Chemia_5_1_Validate_Error_message_while_Creating_Attributes" finished-at="2025-11-10T11:41:12 IST" duration-ms="15612" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_message_while_Creating_Attributes -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_AllTypesOf_Attributes_And_Multiple_Attribute_WithSameName()[pri:6, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:41:12 IST" name="TC_Chemia_5_1_Validate_Creating_AllTypesOf_Attributes_And_Multiple_Attribute_WithSameName" finished-at="2025-11-10T11:41:24 IST" duration-ms="12797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_AllTypesOf_Attributes_And_Multiple_Attribute_WithSameName -->
+        <test-method signature="TC_Chemia_5_1_Validate_Modifying_Attribute()[pri:7, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:41:24 IST" name="TC_Chemia_5_1_Validate_Modifying_Attribute" finished-at="2025-11-10T11:41:34 IST" duration-ms="9228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Modifying_Attribute -->
+        <test-method signature="TC_Chemia_5_1_Validate_Removeing_Attribute()[pri:8, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:41:34 IST" name="TC_Chemia_5_1_Validate_Removeing_Attribute" finished-at="2025-11-10T11:41:38 IST" duration-ms="4462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Removeing_Attribute -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_message_on_UserTab()[pri:9, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:41:38 IST" name="TC_Chemia_5_1_Validate_Error_message_on_UserTab" finished-at="2025-11-10T11:41:50 IST" duration-ms="11555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_message_on_UserTab -->
+        <test-method signature="TC_Chemia_5_1_Validate_Adding_users_to_The_Project()[pri:10, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:41:50 IST" name="TC_Chemia_5_1_Validate_Adding_users_to_The_Project" finished-at="2025-11-10T11:42:13 IST" duration-ms="22929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Adding_users_to_The_Project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Notify_And_Remove_user()[pri:11, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:42:13 IST" name="TC_Chemia_5_1_Validate_Notify_And_Remove_user" finished-at="2025-11-10T11:42:21 IST" duration-ms="8330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Notify_And_Remove_user -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_Messages_On_innovator_Charater_Tab()[pri:12, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:42:21 IST" name="TC_Chemia_5_1_Validate_Error_Messages_On_innovator_Charater_Tab" finished-at="2025-11-10T11:42:55 IST" duration-ms="34126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_Messages_On_innovator_Charater_Tab -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_Innovator_Charater_to_Project()[pri:13, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:42:55 IST" name="TC_Chemia_5_1_Validate_Creating_Innovator_Charater_to_Project" finished-at="2025-11-10T11:43:17 IST" duration-ms="22388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_Innovator_Charater_to_Project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Editng_Innovator_Charater_And_uploadingFile()[pri:14, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:43:17 IST" name="TC_Chemia_5_1_Validate_Editng_Innovator_Charater_And_uploadingFile" finished-at="2025-11-10T11:43:23 IST" duration-ms="5970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Editng_Innovator_Charater_And_uploadingFile -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_messages_For_mileStone()[pri:15, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:43:23 IST" name="TC_Chemia_5_1_Validate_Error_messages_For_mileStone" finished-at="2025-11-10T11:43:38 IST" duration-ms="14706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_messages_For_mileStone -->
+        <test-method signature="TC_Chemia_5_1_Validating_MileStonetab()[pri:16, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:43:38 IST" name="TC_Chemia_5_1_Validating_MileStonetab" finished-at="2025-11-10T11:44:01 IST" duration-ms="23017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validating_MileStonetab -->
+        <test-method signature="TC_Chemia_5_1_Validate_Error_Messages_ExperimentParameters()[pri:17, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:44:01 IST" name="TC_Chemia_5_1_Validate_Error_Messages_ExperimentParameters" finished-at="2025-11-10T11:44:19 IST" duration-ms="18067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Error_Messages_ExperimentParameters -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_Experiment_Parameters()[pri:18, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:44:19 IST" name="TC_Chemia_5_1_Validate_Creating_Experiment_Parameters" finished-at="2025-11-10T11:44:54 IST" duration-ms="34540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_Experiment_Parameters -->
+        <test-method signature="TC_Chemia_5_1_Validate_Modifying_Experiment_Parameters()[pri:19, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:44:54 IST" name="TC_Chemia_5_1_Validate_Modifying_Experiment_Parameters" finished-at="2025-11-10T11:45:10 IST" duration-ms="15942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Modifying_Experiment_Parameters -->
+        <test-method signature="TC_Chemia_5_1_Validate_Removeing_Experiment_Parameters()[pri:20, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:45:10 IST" name="TC_Chemia_5_1_Validate_Removeing_Experiment_Parameters" finished-at="2025-11-10T11:45:49 IST" duration-ms="38965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Removeing_Experiment_Parameters -->
+        <test-method signature="TC_Chemia_5_1_Validate_Attachement_error_Messages()[pri:21, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:45:49 IST" name="TC_Chemia_5_1_Validate_Attachement_error_Messages" finished-at="2025-11-10T11:46:00 IST" duration-ms="11391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Attachement_error_Messages -->
+        <test-method signature="TC_Chemia_5_1_Validate_Adding_atachment_To_Project()[pri:22, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:46:00 IST" name="TC_Chemia_5_1_Validate_Adding_atachment_To_Project" finished-at="2025-11-10T11:47:08 IST" duration-ms="68378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Adding_atachment_To_Project -->
+        <test-method signature="TC_Chemia_5_1_Validate_Modify_Remove_attachemnt()[pri:23, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:47:08 IST" name="TC_Chemia_5_1_Validate_Modify_Remove_attachemnt" finished-at="2025-11-10T11:47:34 IST" duration-ms="25940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Modify_Remove_attachemnt -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_NoteBook()[pri:24, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:47:34 IST" name="TC_Chemia_5_1_Validate_Creating_NoteBook" finished-at="2025-11-10T11:48:10 IST" duration-ms="35739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_NoteBook -->
+        <test-method signature="TC_Chemia_5_1_Validate_modifying_NoteBook()[pri:25, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:48:10 IST" name="TC_Chemia_5_1_Validate_modifying_NoteBook" finished-at="2025-11-10T11:48:12 IST" duration-ms="1597" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Context:unexpected alert open: {Alert text : Cannot invoke "io.jsonwebtoken.Claims.entrySet()" because "claims" is null}
+  (Session info: chrome=142.0.7444.60): Cannot invoke "io.jsonwebtoken.Claims.entrySet()" because "claims" is null
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a1ba411d078ebe52c334d0453004a15, findElement {using=xpath, value=//span[@aria-label='Select Project']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\Narendra.M\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50716}, goog:processID: 21284, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50716/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7a1ba411d078ebe52c334d0453004a15]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Context:unexpected alert open: {Alert text : Cannot invoke "io.jsonwebtoken.Claims.entrySet()" because "claims" is null}
+  (Session info: chrome=142.0.7444.60): Cannot invoke "io.jsonwebtoken.Claims.entrySet()" because "claims" is null
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7a1ba411d078ebe52c334d0453004a15, findElement {using=xpath, value=//span[@aria-label='Select Project']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.61 (9884f628acbc..., userDataDir: C:\Users\Narendra.M\AppData...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50716}, goog:processID: 21284, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50716/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7a1ba411d078ebe52c334d0453004a15
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases.TC_Chemia_5_1_Validate_modifying_NoteBook(ProjectAndProjectTabsTestCases.java:1190)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at com.chemia.formulation.testcases.TestRunnerEndToEnd.main(TestRunnerEndToEnd.java:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_modifying_NoteBook -->
+        <test-method signature="TC_Chemia_5_1_Validate_Closing_And_Reopen_NoteBook()[pri:26, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:48:12 IST" name="TC_Chemia_5_1_Validate_Closing_And_Reopen_NoteBook" finished-at="2025-11-10T11:49:12 IST" duration-ms="60524" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Context:Expected condition failed: waiting for presence of element located by: By.xpath: //button/span[text()='Yes'] (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Context:Expected condition failed: waiting for presence of element located by: By.xpath: //button/span[text()='Yes'] (tried for 15 second(s) with 500 milliseconds interval)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases.TC_Chemia_5_1_Validate_Closing_And_Reopen_NoteBook(ProjectAndProjectTabsTestCases.java:1259)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at com.chemia.formulation.testcases.TestRunnerEndToEnd.main(TestRunnerEndToEnd.java:22)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Closing_And_Reopen_NoteBook -->
+        <test-method signature="TC_Chemia_5_1_Validate_Deactivating_NoteBook()[pri:27, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:49:12 IST" name="TC_Chemia_5_1_Validate_Deactivating_NoteBook" finished-at="2025-11-10T11:49:30 IST" duration-ms="18135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Deactivating_NoteBook -->
+        <test-method signature="TC_Chemia_5_1_Validate_NoteBook_Users()[pri:28, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:49:30 IST" name="TC_Chemia_5_1_Validate_NoteBook_Users" finished-at="2025-11-10T11:49:55 IST" duration-ms="24865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_NoteBook_Users -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases@721eb7df]" started-at="2025-11-10T11:49:55 IST" name="tearDown" finished-at="2025-11-10T11:49:55 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.chemia.formulation.testcases.ProjectAndProjectTabsTestCases -->
+      <class name="com.chemia.formulation.testcases.ExperimentE2ETestCases">
+        <test-method is-config="true" signature="DriverSetp()[pri:0, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:49:55 IST" name="DriverSetp" finished-at="2025-11-10T11:49:57 IST" duration-ms="1705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DriverSetp -->
+        <test-method signature="Settings()[pri:-1, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:49:57 IST" name="Settings" finished-at="2025-11-10T11:50:08 IST" duration-ms="10442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Settings -->
+        <test-method signature="TC_Chemia_5_1_Validate_Creating_Experiment()[pri:0, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:50:08 IST" name="TC_Chemia_5_1_Validate_Creating_Experiment" finished-at="2025-11-10T11:50:33 IST" duration-ms="25391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Creating_Experiment -->
+        <test-method signature="TC_Chemia_5_1_Validate_Summary_And_Formulation_proparties()[pri:1, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:50:33 IST" name="TC_Chemia_5_1_Validate_Summary_And_Formulation_proparties" finished-at="2025-11-10T11:50:50 IST" duration-ms="17094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Summary_And_Formulation_proparties -->
+        <test-method signature="TC_Chemia_5_1_Validate_API_And_Stage_Sections()[pri:2, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:50:50 IST" name="TC_Chemia_5_1_Validate_API_And_Stage_Sections" finished-at="2025-11-10T11:51:25 IST" duration-ms="34715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_API_And_Stage_Sections -->
+        <test-method signature="TC_Chemia_5_1_Validate_Manfacturing_Procedure_Section()[pri:4, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:51:25 IST" name="TC_Chemia_5_1_Validate_Manfacturing_Procedure_Section" finished-at="2025-11-10T11:51:52 IST" duration-ms="26795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Manfacturing_Procedure_Section -->
+        <test-method signature="TC_Chemia_5_1_Validate_Attachemnt_Section()[pri:5, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:51:52 IST" name="TC_Chemia_5_1_Validate_Attachemnt_Section" finished-at="2025-11-10T11:51:56 IST" duration-ms="3953" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Attachemnt_Section -->
+        <test-method signature="TC_Chemia_5_1_Validate_ResultParameter_Section()[pri:6, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:51:56 IST" name="TC_Chemia_5_1_Validate_ResultParameter_Section" finished-at="2025-11-10T11:52:00 IST" duration-ms="4277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_ResultParameter_Section -->
+        <test-method signature="TC_Chemia_5_1_Validate_Saving_experiment()[pri:7, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:52:00 IST" name="TC_Chemia_5_1_Validate_Saving_experiment" finished-at="2025-11-10T11:52:04 IST" duration-ms="4109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Saving_experiment -->
+        <test-method signature="TC_Chemia_5_1_Validate_PreApprovalRework_and_preApprove_experiment()[pri:8, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:52:04 IST" name="TC_Chemia_5_1_Validate_PreApprovalRework_and_preApprove_experiment" finished-at="2025-11-10T11:53:29 IST" duration-ms="85510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_PreApprovalRework_and_preApprove_experiment -->
+        <test-method signature="TC_Chemia_5_1_Validate_Verification_And_VerificationRework_Experiment()[pri:9, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:53:29 IST" name="TC_Chemia_5_1_Validate_Verification_And_VerificationRework_Experiment" finished-at="2025-11-10T11:54:57 IST" duration-ms="87474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Verification_And_VerificationRework_Experiment -->
+        <test-method signature="TC_Chemia_5_1_Validate_Disscussion_Conclusion_and_FurtherActions_Section()[pri:10, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:54:57 IST" name="TC_Chemia_5_1_Validate_Disscussion_Conclusion_and_FurtherActions_Section" finished-at="2025-11-10T11:55:14 IST" duration-ms="17325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Disscussion_Conclusion_and_FurtherActions_Section -->
+        <test-method signature="TC_Chemia_5_1_Validate_Review_And_ReviewRework_Experiment()[pri:11, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:55:14 IST" name="TC_Chemia_5_1_Validate_Review_And_ReviewRework_Experiment" finished-at="2025-11-10T11:57:01 IST" duration-ms="107021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Review_And_ReviewRework_Experiment -->
+        <test-method signature="TC_Chemia_5_1_Validate_Experiment_Cloning()[pri:12, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:57:01 IST" name="TC_Chemia_5_1_Validate_Experiment_Cloning" finished-at="2025-11-10T11:57:19 IST" duration-ms="17803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_Chemia_5_1_Validate_Experiment_Cloning -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.chemia.formulation.testcases.ExperimentE2ETestCases@7a9c84a5]" started-at="2025-11-10T11:57:19 IST" name="tearDown" finished-at="2025-11-10T11:57:19 IST" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.chemia.formulation.testcases.ExperimentE2ETestCases -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>
